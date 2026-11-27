@@ -56,8 +56,8 @@ iv) Perform face detection with label in real-time video from webcam.
 - Step 6: Release video capture and destroy all OpenCV windows
 
 ## Program :
-### Developed by : Rishikesh S
-### Register Number : 212225240118
+### Developed by : NITESH BHANDARI K
+### Register Number : 212225240101
 ```
 # Import libraries, load the image and Haar cascade classifiers
 import cv2
@@ -130,28 +130,30 @@ finally:
 ## Output :
 
 ### INPUT IMAGES :
-
-<img width="948" height="1260" alt="image" src="https://github.com/user-attachments/assets/5821ecef-50b8-4d28-9535-499c0f3bb69b" />
+<img width="452" height="286" alt="image" src="https://github.com/user-attachments/assets/123be82c-303e-42ba-8d0e-99716f737615" />
 
 
 ## ROI :
 
-<img width="966" height="1287" alt="image" src="https://github.com/user-attachments/assets/79fc1bd7-c91c-4b4f-b288-55ddbdfc7d80" />
+<img width="455" height="292" alt="image" src="https://github.com/user-attachments/assets/d15eddb6-b110-4afb-8290-9030e7aef9d1" />
+
 
 
 ### FACE DETECTION :
 
-<img width="1176" height="1566" alt="image" src="https://github.com/user-attachments/assets/be54856e-42d2-4b42-b15a-9713ebcebf90" />
+
+<img width="776" height="440" alt="image" src="https://github.com/user-attachments/assets/de0b06e9-95ef-4e90-87e2-b35df0429646" />
 
 
 ### EYE DETECTION :
 
-<img width="1170" height="1575" alt="image" src="https://github.com/user-attachments/assets/7388a32d-c3ba-444c-bd12-77e1029816e5" />
+<img width="765" height="448" alt="image" src="https://github.com/user-attachments/assets/35409c83-97b8-448c-9d16-f59f6bbd15d4" />
 
 
 ### LIVE CAMERA FACE DETECTION : 
 
-<img width="1230" height="978" alt="image" src="https://github.com/user-attachments/assets/f4588045-d206-4f5b-ae28-c6ddce4bbbaa" />
+<img width="608" height="467" alt="image" src="https://github.com/user-attachments/assets/f18407ad-8c10-4256-bf3c-d0d7465cb230" />
+
 
 
 ### Result :
